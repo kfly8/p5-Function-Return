@@ -1,4 +1,4 @@
-requires 'perl', '5.014004';
+requires 'perl', '5.024000';
 
 requires 'Attribute::Handlers';
 requires 'Sub::Meta', '0.08';

@@ -1,0 +1,13 @@
+name: test
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_call: # by release.yml
+permissions:
+  contents: read
+jobs:
+  test:
+    uses: kfly8/cpan-workflows/.github/workflows/test.yml@3b24371bc4be629cc57968ecd1f0626b116e582f # v1.2.0
+    with:
+      coverage: true

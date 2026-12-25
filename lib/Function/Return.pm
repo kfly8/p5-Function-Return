@@ -1,9 +1,9 @@
 package Function::Return;
 
-use v5.14.0;
+use v5.24.0;
 use warnings;
 
-our $VERSION = "0.15";
+our $VERSION = "v0.150.0";
 
 use Attribute::Handlers;
 use B::Hooks::EndOfScope;
@@ -219,7 +219,7 @@ Function::Return allows you to specify a return type for your functions.
 
 =head2 SUPPORT
 
-This module supports all perl versions starting from v5.14.
+This module requires Perl 5.24 or later.
 
 =head2 IMPORT OPTIONS
 

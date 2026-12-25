@@ -1,6 +1,7 @@
 Revision history for Perl extension Function-Return
 
 {{$NEXT}}
+    - Require Perl 5.24, use versions like v1.2.3, and release via GitHub Actions.
 
 0.15 2023-03-26T05:31:00Z
     - [BUGFIX] An error occurred if the type takes string parameters #28 (Thanks @ybrliiu)
