@@ -1,6 +1,7 @@
 Revision history for Perl extension Function-Return
 
 {{$NEXT}}
+    - Accept a type whose name has characters such as "!", and die if the wrapper cannot be built.
     - Require Perl 5.24, use versions like v1.2.3, and release via GitHub Actions.
 
 0.15 2023-03-26T05:31:00Z

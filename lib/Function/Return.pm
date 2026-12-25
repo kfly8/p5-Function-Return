@@ -100,6 +100,10 @@ sub wrap_sub {
         }
     }
 
+    # The names of the types are read from the generated code, not written into it: a name may
+    # contain any character
+    my @names = map { "$_" } @$types;
+
     my @src;
     push @src => sprintf('_croak "Required list context in fun %s because of multiple return values function" if !wantarray;', $shortname) if @$types > 1;
 
@@ -110,11 +114,11 @@ sub wrap_sub {
     push @src => 'return if !@ret;' if @$types == 0;
 
     # check count
-    push @src => sprintf(q|_croak qq!Too few return values for fun %s (expected %s, got @{[map { defined $_ ? $_ : 'undef' } @ret]})! if @ret < %d;|,
-                         $shortname, "@$types", scalar @$types) if @$types > 0;
+    push @src => sprintf(q|_croak qq!Too few return values for fun %s (expected @names, got @{[map { defined $_ ? $_ : 'undef' } @ret]})! if @ret < %d;|,
+                         $shortname, scalar @$types) if @$types > 0;
 
-    push @src => sprintf(q|_croak qq!Too many return values for fun %s (expected %s, got @{[map { defined $_ ? $_ : 'undef' } @ret]})! if @ret > %d;|,
-                         $shortname, "@$types", scalar @$types);
+    push @src => sprintf(q|_croak qq!Too many return values for fun %s (expected @names, got @{[map { defined $_ ? $_ : 'undef' } @ret]})! if @ret > %d;|,
+                         $shortname, scalar @$types);
 
     # type check
     for my $i (0 .. $#$types) {
@@ -125,7 +129,7 @@ sub wrap_sub {
     push @src => 'return $ret[0];' if @$types == 1;
 
     my $src = join "\n", @src;
-    my $code = eval "sub { $src }"; ## no critic
+    my $code = eval "sub { $src }" or die $@; ## no critic
     return $code;
 }
 
