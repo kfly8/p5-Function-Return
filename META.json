@@ -4,13 +4,13 @@
       "kfly8 <kfly@cpan.org>"
    ],
    "dynamic_config" : 0,
-   "generated_by" : "Minilla/v3.1.21, CPAN::Meta::Converter version 2.150010",
+   "generated_by" : "Minilla/v3.3.2",
    "license" : [
       "perl_5"
    ],
    "meta-spec" : {
       "url" : "http://search.cpan.org/perldoc?CPAN::Meta::Spec",
-      "version" : 2
+      "version" : "2"
    },
    "name" : "Function-Return",
    "no_index" : {
@@ -48,7 +48,7 @@
             "Scope::Upper" : "0",
             "Sub::Meta" : "0.08",
             "namespace::autoclean" : "0",
-            "perl" : "5.014004"
+            "perl" : "v5.24.0"
          }
       },
       "test" : {
@@ -71,7 +71,7 @@
          "web" : "https://github.com/kfly8/p5-Function-Return"
       }
    },
-   "version" : "0.15",
+   "version" : "v0.150.0",
    "x_authority" : "cpan:KFLY",
    "x_contributors" : [
       "Mohammad S Anwar <mohammad.anwar@yahoo.com>",
@@ -79,6 +79,6 @@
       "kobaken <kentafly88@gmail.com>",
       "ybrliiu <raian@reeshome.org>"
    ],
-   "x_serialization_backend" : "JSON::PP version 4.07",
+   "x_serialization_backend" : "JSON::PP version 4.16",
    "x_static_install" : 1
 }
