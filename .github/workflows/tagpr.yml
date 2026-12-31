@@ -16,4 +16,4 @@ jobs:
       contents: write
       issues: read
       pull-requests: write
-    uses: kfly8/cpan-workflows/.github/workflows/tagpr.yml@52db23f011450c8ba1a51ebbd06564f008a24f22 # v1.5.0
+    uses: kfly8/cpan-workflows/.github/workflows/tagpr.yml@68636098802d7d8959acc4725adc94be2a9d4528 # v1.6.0
