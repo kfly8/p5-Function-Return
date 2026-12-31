@@ -2,6 +2,8 @@ Revision history for Perl extension Function-Return
 
 {{$NEXT}}
 
+v0.151.2 2026-12-31T01:21:19Z
+
     - Build with ExtUtils::MakeMaker instead of Module::Build::Tiny
 
 v0.151.1 2026-12-28T02:35:56Z
